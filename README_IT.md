@@ -2,15 +2,43 @@
 
 [English](README.md) · [Istruzioni della skill](SKILL.md) · [Licenza MIT](LICENSE)
 
-![Montagne e tramonto con onde turchesi](assets/horizon.svg)
+Crea il README del tuo profilo GitHub a partire da LinkedIn, da un CV o da qualche appunto. Scegli lo stile e guarda l’anteprima prima di pubblicare.
 
-Crea o aggiorna il README del tuo profilo GitHub partendo da appunti, CV o LinkedIn. Puoi scegliere lingua, pubblico e stile, dal semplice Markdown a un terminale animato.
+## Installa la skill con il tuo agente
 
-## Provala
+**Copia questo messaggio nella chat di Codex o di un agente compatibile con [Agent Skills](https://agentskills.io/).** Non servono Python o comandi da terminale per installarla.
 
-> Usa $github-readme-optimizer per il mio profilo in inglese. Voglio parlare ai recruiter. Uso Kotlin ogni giorno, conosco Python e sto automatizzando le attività ripetitive dei rilasci. Metti questa priorità prima dello stack. Nel tempo libero faccio arrampicata. Niente progetti. Mostrami solo l’anteprima.
+```text
+Installa la skill github-readme-optimizer per il mio utente da
+https://github.com/Dario-Miccinelli/github-readme-optimizer
 
-Se LinkedIn richiede l’accesso, puoi incollare il testo o fornire un’esportazione. Puoi saltare le domande facoltative.
+Controlla SKILL.md e i file collegati prima di installarla.
+Usa la cartella delle skill supportata dal tuo ambiente e conserva
+eventuali personalizzazioni. Verifica che la skill sia disponibile
+e spiegami come avviarla. Non modificare il mio profilo GitHub.
+```
+
+## Esempio reale · Il profilo di Dario Miccinelli
+
+[Guarda il profilo su GitHub](https://github.com/Dario-Miccinelli) · [Apri la GIF a grandezza naturale](examples/profile-preview.gif)
+
+![Anteprima animata del README di Dario Miccinelli con terminale, skyline di Aarhus, focus su AI e automazione, stack e passioni](examples/profile-preview.gif)
+
+La GIF riproduce il README pubblicato in tema scuro. Il terminale esegue un’animazione di `dotnet build`. C# e .NET sono in evidenza come strumenti di uso quotidiano e la sezione su AI e automazione precede lo stack.
+
+## Crea il tuo profilo
+
+Dopo l’installazione apri una nuova chat in Codex e prova questo messaggio.
+
+```text
+Usa $github-readme-optimizer per creare il mio README GitHub in inglese.
+Voglio parlare ai recruiter. Chiedimi quali strumenti uso ogni giorno,
+a cosa sto lavorando e cosa mi piace fare nel tempo libero.
+Crea un banner animato in stile cyberpunk e mostrami l’anteprima
+completa. Aspetta il mio via libera prima di pubblicare.
+```
+
+Puoi scegliere anche uno stile minimal o illustrato. Se LinkedIn richiede l’accesso, puoi incollare il testo o fornire un’esportazione. Puoi saltare le domande facoltative.
 
 ## Come funziona
 
@@ -20,9 +48,10 @@ Se LinkedIn richiede l’accesso, puoi incollare il testo o fornire un’esporta
 
 Un corso passato non dimostra che stai ancora studiando quella tecnologia. Sei tu a indicare le competenze quotidiane, quelle che conosci e gli eventuali progetti da mostrare. Una richiesta di anteprima non autorizza il push.
 
-## Installazione
+La lettura dei link, il rendering e il push dipendono dagli strumenti dell’agente. La pubblicazione richiede accesso in scrittura. Non inviare credenziali in chat.
 
-Puoi chiedere al tuo agente di installare la skill da [questo repository](https://github.com/Dario-Miccinelli/github-readme-optimizer) dopo aver controllato SKILL.md e le risorse collegate, preservando eventuali personalizzazioni.
+<details>
+<summary>Installazione manuale alternativa per Codex</summary>
 
 Per installarla manualmente in Codex usa una destinazione libera. Se hai configurato CODEX_HOME, usa la sua cartella skills.
 
@@ -40,21 +69,8 @@ git clone https://github.com/Dario-Miccinelli/github-readme-optimizer.git "$HOME
 
 Apri una nuova conversazione e richiama `$github-readme-optimizer`. Per altri agenti compatibili con [Agent Skills](https://agentskills.io/) copia la cartella nella directory supportata, con SKILL.md al primo livello.
 
-## Requisiti e controlli locali
+</details>
 
-Per scrivere bastano un agente compatibile e i tuoi appunti. La lettura dei link, il rendering e il push dipendono dagli strumenti disponibili. Per pubblicare serve l’accesso in scrittura. Non inviare credenziali in chat e tieni le bozze personali fuori dalla skill.
+## Risorse
 
-Lo [script facoltativo](scripts/check_profile.py) usa Python 3.9 o successivo senza dipendenze esterne. Esegui i comandi dalla cartella della skill. Su Windows puoi usare `py -3` al posto di `python3`.
-
-```sh
-python3 scripts/check_profile.py .
-python3 scripts/check_profile.py ../bozza --zip ../anteprima.zip
-python3 scripts/check_profile.py ../finale --compare ../anteprima.zip
-python3 -B -m unittest discover -s tests -v
-```
-
-Lo ZIP include README.md e le immagini locali individuate nei tag img e nella sintassi Markdown semplice. Per includere una licenza aggiungi `--notice assets/LICENSE.txt` sia alla creazione sia al confronto. Puoi ripetere l’opzione. Il confronto verifica i file byte per byte. Controlla separatamente immagini remote, riferimenti complessi, allegati, licenze, animazioni e dati personali. Lo script non renderizza il profilo e non pubblica nulla.
-
-## Come contribuire
-
-Consulta le guide alla [scrittura](references/writing.md) e alla [pubblicazione](references/delivery.md). Usa dati fittizi nei test. Esegui i [casi di comportamento](tests/routing_cases.json) in conversazioni separate con un repository simulato. I test automatici verificano i file e lo script, senza valutare la qualità del testo o il comportamento dell’agente.
+[Guida alla scrittura](references/writing.md) · [Controlli facoltativi per sviluppatori](CONTRIBUTING.md) · [Licenza delle icone Devicon](examples/Devicon-LICENSE.txt)

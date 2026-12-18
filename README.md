@@ -2,19 +2,42 @@
 
 [Italiano](README_IT.md) · [Skill instructions](SKILL.md) · [MIT license](LICENSE)
 
-![Terminal with a blinking cursor over a neon skyline](assets/terminal.svg)
+Turn a LinkedIn profile, a CV or a few notes into a personal GitHub README. Choose a style and see the full preview before publishing.
 
-Turn a few notes, a CV or a LinkedIn profile into a personal GitHub README. See the complete draft before you decide whether to publish. Bring your own style, from plain Markdown to an animated terminal.
+## Install with your agent
 
-## Try it
+**Copy this message into Codex or another agent that supports [Agent Skills](https://agentskills.io/).** No Python or terminal commands are needed for agent installation.
 
-> Use $github-readme-optimizer to write my profile in English for recruiters. I work with Kotlin every day, know Python and want to spend less time on manual releases. Lead with automation. I enjoy bouldering. No project list. Show a preview only.
+```text
+Install the github-readme-optimizer skill for my user account from
+https://github.com/Dario-Miccinelli/github-readme-optimizer
 
-A short opening for this fictional profile might read
+Inspect SKILL.md and its references first. Use the skills directory
+supported by your environment and preserve existing customizations.
+Verify that the skill is available and tell me how to invoke it.
+Leave my GitHub profile unchanged.
+```
 
-> I build software with Kotlin. Lately I've been looking for ways to automate the steps I repeat every time I ship a release.
+## Real example · Dario Miccinelli’s profile
 
-The agent asks only for missing details. You can skip any field or paste the relevant parts of a profile if LinkedIn requires a login.
+[View the live GitHub profile](https://github.com/Dario-Miccinelli) · [Open the full-size GIF](examples/profile-preview.gif)
+
+![Animated preview of Dario Miccinelli’s README with a terminal, Aarhus skyline, AI and automation focus, tech stack and hobbies](examples/profile-preview.gif)
+
+This dark-mode preview recreates the published README. The terminal animates `dotnet build`, the stack highlights C# and .NET as daily tools, and the introduction puts AI and automation ahead of the technology list.
+
+## Create your own profile
+
+After installation, open a new Codex chat and try this prompt.
+
+```text
+Use $github-readme-optimizer to write my GitHub profile in English
+for recruiters. Ask about my daily tools, current focus and hobbies.
+Give it a cyberpunk banner with an animated terminal and show me
+the complete preview. Wait for my approval before publishing.
+```
+
+Prefer a minimal layout or a static illustration? Ask for it in the same prompt. You can skip any optional questions or paste profile text if LinkedIn requires a login.
 
 ## Choose a mode
 
@@ -26,11 +49,10 @@ The agent asks only for missing details. You can skip any field or paste the rel
 
 Courses do not determine your current stack. Public repositories are not automatically portfolio pieces. The agent keeps artwork and accessible descriptions aligned with your edits.
 
-## Install
+Reading URLs, rendering media and pushing to GitHub depend on the agent’s tools. Publishing requires repository write access. Keep credentials out of prompts.
 
-Ask a skill-capable agent to install the repository with this prompt.
-
-> Install the github-readme-optimizer skill from https://github.com/Dario-Miccinelli/github-readme-optimizer for my user account. Inspect SKILL.md and its references first. Preserve existing customizations. Verify discovery without publishing anything.
+<details>
+<summary>Alternative manual installation for Codex</summary>
 
 For a manual Codex install, use a fresh destination. If you have customized CODEX_HOME, use its skills directory instead.
 
@@ -48,30 +70,8 @@ git clone https://github.com/Dario-Miccinelli/github-readme-optimizer.git "$HOME
 
 Open a new conversation and invoke `$github-readme-optimizer`. For another [Agent Skills](https://agentskills.io/) host, place this folder in its supported skills directory with SKILL.md directly inside. Invocation and available tools vary by host.
 
-## What you need
+</details>
 
-Writing works with a compatible agent and your own notes. No LinkedIn account, API key or Python package is required for drafting. Reading URLs, rendering media and pushing to GitHub depend on the host. Publishing requires repository write access. Keep credentials out of prompts and personal drafts out of the installation directory.
+## Resources
 
-## Offline checks
-
-Run from the skill folder with Python 3.9+. On Windows you can use `py -3` instead of `python3`.
-
-```sh
-python3 scripts/check_profile.py .
-python3 scripts/check_profile.py ../draft --zip ../review.zip
-python3 scripts/check_profile.py ../staging --compare ../review.zip
-```
-
-Use a folder containing README.md as the input. The first command checks this repository’s README. The checker reads simple inline Markdown images and HTML img tags, checks local paths and SVG syntax, and reports skipped remote images. It does not render Markdown, inspect animation playback, verify licensing or detect personal information. Review reference-style images, complex URLs, linked downloads and extra license files separately. The optional ZIP contains only README.md and detected local images by default. To include a license, add `--notice assets/LICENSE.txt` to both archive and comparison commands. Repeat for additional notices. It never overwrites an existing archive.
-
-## Develop and test
-
-```sh
-python3 -B -m unittest discover -s tests -v
-```
-
-[SKILL.md](SKILL.md) selects the action. [Writing](references/writing.md) covers content and visuals. [Delivery](references/delivery.md) covers snapshots and publication. The two bundled banners are [horizon](assets/horizon.svg) and [terminal](assets/terminal.svg).
-
-Tests exercise the [checker](scripts/check_profile.py), file references and fixture structure. To evaluate agent behavior, run [the prompts](tests/routing_cases.json) in separate conversations against fictional data and a mock remote. Compare outcomes with the expectations. Unit tests alone cannot evaluate an agent's writing or authorization decisions.
-
-Contributions are welcome. Use fictional examples, include a regression case for behavior changes and run the offline suite before opening a pull request.
+[Writing guide](references/writing.md) · [Optional developer checks](CONTRIBUTING.md) · [Devicon artwork license](examples/Devicon-LICENSE.txt)
