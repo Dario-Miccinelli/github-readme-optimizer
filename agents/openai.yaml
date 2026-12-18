@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub README Optimizer"
+  short_description: "Draft and preview a personal GitHub profile README"
+  default_prompt: "Use $github-readme-optimizer to draft my GitHub profile README and show a complete preview before publishing."

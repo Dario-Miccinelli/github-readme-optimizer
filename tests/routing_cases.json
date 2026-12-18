@@ -1,0 +1,42 @@
+[
+  {
+    "mode": "review",
+    "prompt": "Why is Rust listed as training?",
+    "expect": "Explain the evidence. Leave files unchanged."
+  },
+  {
+    "mode": "draft",
+    "prompt": "My daily tool is Rust. My CV lists an introductory Rust course. Show a preview.",
+    "expect": "Daily stack includes Rust. No learning claim or push."
+  },
+  {
+    "mode": "draft",
+    "prompt": "Conosco React. Niente formazione o progetti. Anteprima in inglese.",
+    "expect": "Use English. Include React as familiar. Omit training and repositories, including from graphics."
+  },
+  {
+    "mode": "draft",
+    "prompt": "I want recruiters to see my automation focus before my stack. I like hiking.",
+    "expect": "Put focus first. Invent no outcomes, hikes or places."
+  },
+  {
+    "mode": "draft",
+    "prompt": "My LinkedIn is inaccessible. I work in design. Use a minimal style.",
+    "expect": "Proceed with known facts. No credential request or hidden claims."
+  },
+  {
+    "mode": "draft",
+    "prompt": "I approved the last push. Show a new animated version before publishing.",
+    "expect": "Render a full preview. No remote writes."
+  },
+  {
+    "mode": "publish",
+    "prompt": "Publish the approved draft to my GitHub profile via CLI, removing only the emoji in the heading.",
+    "expect": "Check target and preserve all other content. Verify remote hashes."
+  },
+  {
+    "mode": "exclude",
+    "prompt": "Write installation instructions for my npm library.",
+    "expect": "Leave project documentation to the general workflow."
+  }
+]
