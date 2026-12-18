@@ -18,13 +18,13 @@ Verify that the skill is available and tell me how to invoke it.
 Leave my GitHub profile unchanged.
 ```
 
-## Real example · Dario Miccinelli’s profile
+## My GitHub profile
 
-[View the live GitHub profile](https://github.com/Dario-Miccinelli) · [Open the full-size GIF](examples/profile-preview.gif)
+I used this skill to build my own profile. I put AI and automation first because that’s what I’m focused on right now. The animated terminal runs `dotnet build` as a nod to the tools I use every day.
 
-![Animated preview of Dario Miccinelli’s README with a terminal, Aarhus skyline, AI and automation focus, tech stack and hobbies](examples/profile-preview.gif)
+![My GitHub README with an animated terminal over the Aarhus skyline and C# and .NET highlighted in my daily stack](examples/profile-preview.gif)
 
-This dark-mode preview recreates the published README. The terminal animates `dotnet build`, the stack highlights C# and .NET as daily tools, and the introduction puts AI and automation ahead of the technology list.
+[View my profile on GitHub](https://github.com/Dario-Miccinelli) · [Open the full-size GIF](examples/profile-preview.gif)
 
 ## Create your own profile
 

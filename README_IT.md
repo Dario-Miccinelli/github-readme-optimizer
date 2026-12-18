@@ -18,13 +18,13 @@ eventuali personalizzazioni. Verifica che la skill sia disponibile
 e spiegami come avviarla. Non modificare il mio profilo GitHub.
 ```
 
-## Esempio reale · Il profilo di Dario Miccinelli
+## Il mio profilo GitHub
 
-[Guarda il profilo su GitHub](https://github.com/Dario-Miccinelli) · [Apri la GIF a grandezza naturale](examples/profile-preview.gif)
+Ho usato questa skill per creare il mio profilo. Ho messo in primo piano l’AI e l’automazione perché è quello su cui mi sto concentrando in questo periodo. Nel terminale animato ho scelto il comando `dotnet build` perché lavoro ogni giorno con C# e .NET.
 
-![Anteprima animata del README di Dario Miccinelli con terminale, skyline di Aarhus, focus su AI e automazione, stack e passioni](examples/profile-preview.gif)
+![Il mio README GitHub con il terminale animato sullo skyline di Aarhus e C# e .NET in evidenza tra gli strumenti che uso ogni giorno](examples/profile-preview.gif)
 
-La GIF riproduce il README pubblicato in tema scuro. Il terminale esegue un’animazione di `dotnet build`. C# e .NET sono in evidenza come strumenti di uso quotidiano e la sezione su AI e automazione precede lo stack.
+[Guarda il mio profilo su GitHub](https://github.com/Dario-Miccinelli) · [Apri la GIF a grandezza naturale](examples/profile-preview.gif)
 
 ## Crea il tuo profilo
 
