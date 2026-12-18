@@ -20,7 +20,7 @@ Leave my GitHub profile unchanged.
 
 ## My GitHub profile
 
-I used this skill to build my own profile. I put AI and automation first because that’s what I’m focused on right now. The animated terminal runs `dotnet build` as a nod to the tools I use every day.
+I used this skill to create my GitHub README. Here’s the result.
 
 ![My GitHub README with an animated terminal over the Aarhus skyline and C# and .NET highlighted in my daily stack](examples/profile-preview.gif)
 

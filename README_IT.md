@@ -20,7 +20,7 @@ e spiegami come avviarla. Non modificare il mio profilo GitHub.
 
 ## Il mio profilo GitHub
 
-Ho usato questa skill per creare il mio profilo. Ho messo in primo piano l’AI e l’automazione perché è quello su cui mi sto concentrando in questo periodo. Nel terminale animato ho scelto il comando `dotnet build` perché lavoro ogni giorno con C# e .NET.
+Ho usato questa skill per creare il mio README GitHub. Ecco il risultato.
 
 ![Il mio README GitHub con il terminale animato sullo skyline di Aarhus e C# e .NET in evidenza tra gli strumenti che uso ogni giorno](examples/profile-preview.gif)
 
