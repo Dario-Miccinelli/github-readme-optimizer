@@ -20,10 +20,10 @@ Use a folder containing README.md as the input. The first command checks this re
 python3 -B -m unittest discover -s tests -v
 ```
 
-[SKILL.md](SKILL.md) selects the action. [Writing](references/writing.md) covers content and visuals. [Delivery](references/delivery.md) covers snapshots and publication. The two bundled banners are [horizon](assets/horizon.svg) and [terminal](assets/terminal.svg).
+[SKILL.md](SKILL.md) selects the action. [Writing](references/writing.md) covers content and visuals. [Delivery](references/delivery.md) covers snapshots and publication. [Styles](references/styles.md) lists the available artwork. [City rendering](references/cities.md) explains how to add a skyline. The optional renderer uses Pillow, while the checker and base tests use only the standard library.
 
 Tests exercise the [checker](scripts/check_profile.py), file references and fixture structure. To evaluate agent behavior, run [the prompts](tests/routing_cases.json) in separate conversations against fictional data and a mock remote. Compare outcomes with the expectations. Unit tests alone cannot evaluate an agent's writing or authorization decisions.
 
 Contributions are welcome. Use fictional examples, include a regression case for behavior changes and run the offline suite before opening a pull request.
 
-When packaging the example in this repository, include `--notice examples/Devicon-LICENSE.txt`.
+When packaging the profile example in this repository, include `--notice examples/Devicon-LICENSE.txt`.

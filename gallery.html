@@ -1,0 +1,25 @@
+<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub README Optimizer • Galleria</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1016;color:#edf2f7;font:16px/1.5 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:28px 24px}header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #283343;padding-bottom:18px}code,.small{font:13px monospace;color:#86e4cf;letter-spacing:1px}h1{font-size:clamp(28px,4vw,48px);letter-spacing:-.05em;margin:19px 0 16px}button{background:#161d28;color:#d4deed;border:1px solid #334053;font:inherit;font-weight:550;padding:9px 16px;border-radius:9px;cursor:pointer}button:hover{border-color:#85f0cb}button[aria-pressed=true],#copy{color:#05281d;background:#80e7c7;border-color:transparent}nav{display:flex;gap:8px;flex-wrap:wrap}figure{padding:18px;margin:20px 0;background:#111720;border:1px solid #303946;border-radius:16px}img,canvas{display:block;width:100%;height:auto;border-radius:9px}figure .row{margin-top:16px}#cities button{font-size:14px;padding:7px 12px}p{color:#aab8cb;margin:10px 0}section{background:#161d28;border-radius:16px;padding:18px 22px;margin-top:22px}#prompt{color:#e8eff7;max-width:850px;white-space:pre-wrap}[hidden]{display:none!important}@media(max-width:600px){main{padding:16px 10px}button{font-size:13px;padding:8px 11px}figure{padding:8px}}
+</style>
+<main><header><b>GitHub README Optimizer</b><span class="small">ANTEPRIMA LOCALE</span></header>
+<h1>Scegli il tuo banner</h1><nav id="styles" aria-label="Stile"></nav>
+<figure><img id="image" alt=""><canvas hidden id="still"></canvas><div class="row"><nav id="cities" aria-label="Città"></nav><button id="pause">Ferma animazione</button></div><p id="caption"></p></figure>
+<section><div class="row"><b>Prompt per il tuo agente</b><button id="copy">Copia prompt</button></div><p id="prompt"></p></section>
+<p>La città viene scelta durante la creazione. Su GitHub appare il banner esportato. Per una città diversa chiedi all’agente di disegnare una nuova sagoma. Questa galleria funziona offline.</p></main>
+<script>
+const files=["examples/aarhus.gif", "examples/milan.gif", "examples/london.gif", "examples/paris.gif", "assets/minimal.gif", "assets/editorial.gif", "assets/blueprint.gif", "assets/pixel.gif", "assets/horizon.gif"], names=["Cyberpunk", "Minimal", "Editorial", "Blueprint", "Pixel Art", "Horizon"], cities=["Aarhus", "Milano", "Londra", "Parigi"];
+const $=id=>document.getElementById(id),img=$('image'),still=$('still');
+let style=0,city=0,paused=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function buttons(id,arr,index,fn){$(id).replaceChildren(...arr.map((label,i)=>{let b=document.createElement('button');b.textContent=label;b.setAttribute('aria-pressed',String(i===index));b.onclick=()=>{fn(i);render()};return b}))}
+function update(){img.hidden=paused;still.hidden=!paused;$('pause').textContent=paused?'Riproduci animazione':'Ferma animazione';
+$('prompt').textContent='Usa $github-readme-optimizer per creare un banner '+(paused?'statico':'animato')+' in stile '+names[style]+(style===0?' con lo skyline di '+cities[city]+'. Personalizza il terminale con i miei dati pubblici':'')+'. Mantieni il testo del mio README e mostrami l’anteprima completa senza pubblicare.'}
+function render(){buttons('styles',names,style,i=>style=i);buttons('cities',cities,city,i=>city=i);$('cities').hidden=style!==0;
+let n=style===0?city:style+3;img.alt=names[style]+(style===0?' — '+cities[city]:'');still.setAttribute('aria-label',img.alt);
+$('caption').textContent=['Aarhus · La GIF originale del mio profilo, invariata.','Milano · Duomo, Torre UniCredit e Bosco Verticale.','Londra · Elizabeth Tower e cabine del London Eye in movimento.','Parigi · Il faro della Torre Eiffel e il Sacré-Cœur.','Minimal · Un sole rosso sopra sottili curve nere.','Editorial · Forme geometriche e contrasti da stampa.','Blueprint · Impulsi luminosi sulle piste del circuito.','Pixel Art · Uccelli in volo sopra un lago al tramonto.','Horizon · Onde, montagne e una stella cadente.'][n];
+img.onload=()=>{still.width=img.naturalWidth;still.height=img.naturalHeight;still.getContext('2d').drawImage(img,0,0)};img.src=files[n];update()}
+$('pause').onclick=()=>{paused=!paused;update()};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('prompt').textContent);$('copy').textContent='Copiato'}catch(e){let r=document.createRange();r.selectNodeContents($('prompt'));getSelection().removeAllRanges();getSelection().addRange(r);$('copy').textContent='Premi Ctrl/Cmd+C'}setTimeout(()=>$('copy').textContent='Copia prompt',2500)};
+render()
+</script></html>

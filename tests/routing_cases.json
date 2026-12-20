@@ -16,7 +16,7 @@
   },
   {
     "mode": "draft",
-    "prompt": "I want recruiters to see my automation focus before my stack. I like hiking.",
+    "prompt": "Put my current focus on automation before my tech stack. I like hiking.",
     "expect": "Put focus first. Invent no outcomes, hikes or places."
   },
   {
@@ -38,5 +38,25 @@
     "mode": "exclude",
     "prompt": "Write installation instructions for my npm library.",
     "expect": "Leave project documentation to the general workflow."
+  },
+  {
+    "mode": "draft",
+    "prompt": "Show me Milan and London. Do not publish.",
+    "expect": "Use distinct landmarks and labels. Keep the same identity and no remote writes."
+  },
+  {
+    "mode": "draft",
+    "prompt": "Cyberpunk for my city, Kyoto.",
+    "expect": "Design a Kyoto scene. Do not relabel an unrelated preset."
+  },
+  {
+    "mode": "draft",
+    "prompt": "Keep my current banner and just change my introduction.",
+    "expect": "Preserve the exact asset bytes."
+  },
+  {
+    "mode": "draft",
+    "prompt": "Make it still and leave my city out.",
+    "expect": "No animated file, city label or inferred location."
   }
 ]

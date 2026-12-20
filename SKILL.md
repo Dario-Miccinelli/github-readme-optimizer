@@ -27,6 +27,10 @@ When material details are missing, ask once in a short grouped message. Let the 
 
 Skip answered questions. If LinkedIn is inaccessible, use available facts and explain the gap. Offer pasted text or an export when needed. Never request credentials. Do not import private repositories, personal contact details, exact addresses or hidden data into a public profile. Retain intentional public links unless asked to remove them.
 
+## Style selection
+
+For a redesign, offer the [six styles](references/styles.md) in the user's language. Show the comparison when asked or when the user wants help deciding. Accept a name, number or custom direction. Respect an existing choice without asking again. Keep the approved banner on copy-only edits. For Cyberpunk, follow [the city guide](references/cities.md) to match the skyline to the city the user chooses. Ask about motion and city together when relevant. Skip location if unwanted.
+
 ## Finish
 
 Show a full preview in the requested medium when feasible. Identify any approximation, unverified claim or missing check. Deliver portable files, or self-contained Markdown when files are unavailable. For approved publishing, report the verified destination and commit or a precise blocker.

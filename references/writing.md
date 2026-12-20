@@ -17,14 +17,14 @@ Use projects when supplied for inclusion or when asked to select them. Verify au
 
 ## Write for a person
 
-For recruiters, lead with role, daily tools and a clear way to get in touch. For collaborators, lead with the problems the person wants to work on. Use one H1. If a current priority matters most, place it before the stack. For small edits preserve unrelated content, order, manual HTML and automation markers.
+Lead with what the person wants readers to remember. This could be their role, the tools they use daily or a problem they want to solve with others. Use one H1. If a current priority matters most, place it before the stack. For small edits preserve unrelated content, order, manual HTML and automation markers.
 
 Use a concrete first-person sentence in the person's voice. For example, given “I automate release notes so I can work on search,” write “I'm automating release notes so I can spend more time on search.” Avoid generic mission statements, invented anecdotes, forced parallels between hobbies and coding, and claims that experiments already succeeded. If all you know is “climbing,” a short mention is enough.
 
 ## Choose the visual treatment
 
 - Minimal: use Markdown headings, short paragraphs and grouped inline code.
-- Illustrated: copy [horizon.svg](../assets/horizon.svg) into the draft under assets/ and adapt the palette or geometry. For a terminal theme use [terminal.svg](../assets/terminal.svg). Rename the file if the destination conflicts.
+- Illustrated: copy [horizon.svg](../assets/horizon.svg) into the draft under assets/ and adapt the palette or geometry. For Cyberpunk follow [the style guide](styles.md). Only for a simple generic terminal use [terminal.svg](../assets/terminal.svg). Rename the file if the destination conflicts.
 - Animated: keep the first frame meaningful, respect reduced motion where possible and avoid flashing. Offer a local GIF when animation fidelity matters. Verify playback and keep a static fallback. Prefer a single focal animation.
 - Technology icons: use approved, licensed artwork with required notices. Check exact names and variants. Match icon order, visible categories, Markdown and alt text after every correction. Do not indicate expertise by logo size alone.
 

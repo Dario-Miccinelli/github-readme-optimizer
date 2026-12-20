@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="200" viewBox="0 0 1040 200">
+<title>Exploded view of a three-layer circuit board</title>
+<defs><clipPath id="frame"><rect width="1040" height="200" rx="14"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="1040" height="200" fill="#0b365c"/>
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#215579" fill="none"/></pattern></defs><rect width="1040" height="200" fill="url(#grid)"/><g fill="none" stroke="#93dce9" stroke-width="2"><g transform="translate(0 0) scale(1 1)"><path d="M0 15h80L165 55H328"/><circle cx="334" cy="55" r="5" fill="#5cf1c3"/>
+<path d="M0 43h110L195 71H348"/><circle cx="354" cy="71" r="5" fill="#5cf1c3"/>
+<path d="M0 71h140L225 87H368"/><circle cx="374" cy="87" r="5" fill="#5cf1c3"/>
+<path d="M0 99h170L255 103H328"/><circle cx="334" cy="103" r="5" fill="#5cf1c3"/>
+<path d="M0 127h200L285 119H348"/><circle cx="354" cy="119" r="5" fill="#5cf1c3"/>
+<path d="M0 155h230L315 135H368"/><circle cx="374" cy="135" r="5" fill="#5cf1c3"/>
+<path d="M0 183h260L345 151H328"/><circle cx="334" cy="151" r="5" fill="#5cf1c3"/></g>
+<g transform="translate(1040 0) scale(-1 1)"><path d="M0 15h80L165 55H328"/><circle cx="334" cy="55" r="5" fill="#5cf1c3"/>
+<path d="M0 43h110L195 71H348"/><circle cx="354" cy="71" r="5" fill="#5cf1c3"/>
+<path d="M0 71h140L225 87H368"/><circle cx="374" cy="87" r="5" fill="#5cf1c3"/>
+<path d="M0 99h170L255 103H328"/><circle cx="334" cy="103" r="5" fill="#5cf1c3"/>
+<path d="M0 127h200L285 119H348"/><circle cx="354" cy="119" r="5" fill="#5cf1c3"/>
+<path d="M0 155h230L315 135H368"/><circle cx="374" cy="135" r="5" fill="#5cf1c3"/>
+<path d="M0 183h260L345 151H328"/><circle cx="334" cy="151" r="5" fill="#5cf1c3"/></g><path d="M380 15v170m280 0V15M520 0v200" stroke-dasharray="4 5"/><g transform="translate(520 138)"><path d="M-113 0L0 -47 113 0V9L0 56 -113 9Z" fill="#0b365c"/><path d="M-113 0L0 -47 113 0 0 47Z" fill="#15537a"/><path d="M-63 0L0 -26 63 0 0 26Z" stroke="#c5fff0"/></g>
+<g transform="translate(520 100)"><path d="M-113 0L0 -47 113 0V9L0 56 -113 9Z" fill="#0b365c"/><path d="M-113 0L0 -47 113 0 0 47Z" fill="#15537a"/><path d="M-63 0L0 -26 63 0 0 26Z" stroke="#c5fff0"/></g>
+<g transform="translate(520 62)"><path d="M-113 0L0 -47 113 0V9L0 56 -113 9Z" fill="#0b365c"/><path d="M-113 0L0 -47 113 0 0 47Z" fill="#15888f"/><path d="M-63 0L0 -26 63 0 0 26Z" stroke="#c5fff0"/></g></g>
+</g></svg>

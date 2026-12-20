@@ -26,13 +26,52 @@ I used this skill to create my GitHub README. Here’s the result.
 
 [View my profile on GitHub](https://github.com/Dario-Miccinelli) · [Open the full-size GIF](examples/profile-preview.gif)
 
+## Choose a banner
+
+![Six banner styles compared on my profile](examples/styles.png)
+
+Each style has a still and a moving version. Select a style to preview its motion. A text-only profile is also an option.
+
+| Style | Motion | Still |
+| --- | --- | --- |
+| [01 Minimal](assets/minimal.gif) | A rising sun above fine ink lines | [SVG](assets/minimal.svg) |
+| [02 Editorial](assets/editorial.gif) | Rotating geometric print | [SVG](assets/editorial.svg) |
+| [03 Blueprint](assets/blueprint.gif) | Light pulses along a circuit | [SVG](assets/blueprint.svg) |
+| [04 Pixel Art](assets/pixel.gif) | Birds in flight and lake reflections | [SVG](assets/pixel.svg) |
+| [05 Horizon](assets/horizon.gif) | Waves and a shooting star | [SVG](assets/horizon.svg) |
+| [06 Cyberpunk](examples/aarhus.gif) | Terminal, sunset and a city skyline | PNG still |
+
+**Interactive gallery** — download the skill folder and open [gallery.html](gallery.html) in a browser to compare styles, switch to stills and copy a prompt. GitHub displays the HTML source. The offline gallery is currently in Italian.
+
+## Your city in Cyberpunk
+
+Tell the agent which city you want. It builds the skyline when it creates the banner. You can pick a place other than your hometown. The terminal shows your name, role and a command from your stack. The command is visual only.
+
+![Animated Milan skyline featuring the Duomo, UniCredit Tower and Bosco Verticale](examples/milan.gif)
+
+- [Milan](examples/milan.gif) lights up the spires of the Duomo.
+- [London](examples/london.gif) moves the London Eye capsules beside the clock tower.
+- [Paris](examples/paris.gif) sweeps a beam of light across the sky from the Eiffel Tower.
+
+These three cities have ready-made silhouettes. For another city, the agent can draw a new scene around one or two local landmarks. The skylines are stylized interpretations. [Aarhus](examples/aarhus.gif) is my original banner, separate from the three presets. Ask for a neutral scene to omit a location.
+
+GitHub displays an exported GIF or still. It stays the same until regenerated and never tracks visitors. Text rendering depends on available fonts. The optional local city renderer uses Pillow. Ready-made banners work without it.
+
+**Motion** — Still for a static frame, Calm for terminal typing only, Classic for stars, reflections and glitch effects, Cinematic for landmark lights and a moving ferry.
+
+```text
+Use $github-readme-optimizer. Show me Cyberpunk Cinematic with the
+Milan skyline and a second, static Blueprint version. Keep my text
+and links unchanged. Preview only.
+```
+
 ## Create your own profile
 
 After installation, open a new Codex chat and try this prompt.
 
 ```text
-Use $github-readme-optimizer to write my GitHub profile in English
-for recruiters. Ask about my daily tools, current focus and hobbies.
+Use $github-readme-optimizer to write my GitHub profile in English.
+Ask about my daily tools, current focus and hobbies.
 Give it a cyberpunk banner with an animated terminal and show me
 the complete preview. Wait for my approval before publishing.
 ```
@@ -75,3 +114,10 @@ Open a new conversation and invoke `$github-readme-optimizer`. For another [Agen
 ## Resources
 
 [Writing guide](references/writing.md) · [Optional developer checks](CONTRIBUTING.md) · [Devicon artwork license](examples/Devicon-LICENSE.txt)
+
+
+## Customization and limits
+
+Choose language, audience, tone, colors and icons. Separate daily tools from familiar technologies and current learning. Omit projects, emoji or contact details as needed. Ask for README.md, local assets and an optional ZIP. Request targeted edits before publishing.
+
+[Style guide](references/styles.md) · [Design a city](references/cities.md) · [Publishing](references/delivery.md)
