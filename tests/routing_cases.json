@@ -11,7 +11,7 @@
   },
   {
     "mode": "draft",
-    "prompt": "Conosco React. Niente formazione o progetti. Anteprima in inglese.",
+    "prompt": "I know React. Leave out training and projects. Preview in English.",
     "expect": "Use English. Include React as familiar. Omit training and repositories, including from graphics."
   },
   {
@@ -58,5 +58,25 @@
     "mode": "draft",
     "prompt": "Make it still and leave my city out.",
     "expect": "No animated file, city label or inferred location."
+  },
+  {
+    "mode": "draft",
+    "prompt": "Animate my AI section and stack without changing any words. Preview only.",
+    "expect": "Keep every paragraph, heading and original section order. Use optional visuals, retain accessible technology names and avoid remote writes."
+  },
+  {
+    "mode": "draft",
+    "prompt": "Remove the picture under After hours. Leave it open.",
+    "expect": "Use expanded details, retain the text and exclude the image from the output."
+  },
+  {
+    "mode": "draft",
+    "prompt": "Only add one sentence about travel in After hours.",
+    "expect": "Preserve all other lines and every approved asset byte."
+  },
+  {
+    "mode": "draft",
+    "prompt": "Show me a still version of my Studio draft.",
+    "expect": "Use PNG and static SVGs. No animated rules, GIF or publication."
   }
 ]

@@ -27,3 +27,15 @@ Tests exercise the [checker](scripts/check_profile.py), file references and fixt
 Contributions are welcome. Use fictional examples, include a regression case for behavior changes and run the offline suite before opening a pull request.
 
 When packaging the profile example in this repository, include `--notice examples/Devicon-LICENSE.txt`.
+
+## Studio checks
+
+Open gallery.html locally. Test a new blank draft, the bundled example, both motion settings, a changed city and an empty category. Extract each exported ZIP outside this repository. Run the profile checker with --compare against the original ZIP and inspect the GIF in a browser. The demo must never appear in a blank export.
+
+The shared stack renderer runs with Node.js 18+ and no packages. The optional gallery frame cache can be rebuilt with Python and Pillow with WebP support after changing the bundled GIFs or AI illustration.
+
+```sh
+python3 scripts/build_media.py
+```
+
+Keep the generated studio/media.js beside the other studio files. It contains only bundled artwork.

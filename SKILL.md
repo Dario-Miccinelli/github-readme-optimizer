@@ -1,11 +1,11 @@
 ---
 name: github-readme-optimizer
-description: Create, review, redesign or publish a personal GitHub profile README from an existing profile, LinkedIn, a CV or notes. Use for personal GitHub bios, profile banners and technology sections. Exclude project documentation and organization profiles.
+description: Create, review, redesign or publish a personal GitHub profile README from an existing profile, LinkedIn, a CV or notes. Use for personal GitHub bios, profile banners, AI workflow graphics, interactive technology tiles and collapsible sections. Exclude project documentation and organization profiles.
 ---
 
 # GitHub README Optimizer
 
-Work in the user's language. Follow their requested output language. Preserve the existing profile language on edits unless asked to change it. Keep all personal inputs and drafts outside the installed skill.
+Use English by default for new drafts, prompts and previews. Follow explicit language requests. Preserve the existing profile language on edits unless asked to change it. Keep all personal inputs and drafts outside the installed skill.
 
 ## Choose the action
 
@@ -29,7 +29,15 @@ Skip answered questions. If LinkedIn is inaccessible, use available facts and ex
 
 ## Style selection
 
-For a redesign, offer the [six styles](references/styles.md) in the user's language. Show the comparison when asked or when the user wants help deciding. Accept a name, number or custom direction. Respect an existing choice without asking again. Keep the approved banner on copy-only edits. For Cyberpunk, follow [the city guide](references/cities.md) to match the skyline to the city the user chooses. Ask about motion and city together when relevant. Skip location if unwanted.
+For a redesign, offer the [six styles](references/styles.md). Show the comparison when asked or when the user wants help deciding. Accept a name, number or custom direction. Respect an existing choice without asking again. Keep the approved banner on copy-only edits. For Cyberpunk, follow [the city guide](references/cities.md) to match the skyline to the city the user chooses. Ask about motion and city together when relevant. Skip location if unwanted.
+
+## Interactive profiles
+
+Read [Profile Studio](references/studio.md) for animated focus sections, clickable technology cards, collapsible sections, offline editing and ZIP export. Use [the editor](gallery.html) for a new draft or to demonstrate options.
+
+On visual-only changes, preserve existing prose, headings, links and section order exactly. Compare against the source before delivery. Apply requested text additions only in their intended section. Never rewrite a bio to fit an animation. Distinguish an open section from a closed one and removing an illustration from pausing it. Treat each animation as optional.
+
+For a supplied Studio ZIP, check its contents against the user's request. Keep the approved assets byte-for-byte on unrelated edits. Separate browser-only controls from the interaction available on GitHub.
 
 ## Finish
 

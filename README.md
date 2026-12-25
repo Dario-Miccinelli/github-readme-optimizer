@@ -1,6 +1,6 @@
 # GitHub README Optimizer
 
-[Italiano](README_IT.md) · [Skill instructions](SKILL.md) · [MIT license](LICENSE)
+[Skill instructions](SKILL.md) · [MIT license](LICENSE)
 
 Turn a LinkedIn profile, a CV or a few notes into a personal GitHub README. Choose a style and see the full preview before publishing.
 
@@ -18,9 +18,24 @@ Verify that the skill is available and tell me how to invoke it.
 Leave my GitHub profile unchanged.
 ```
 
+## Try Profile Studio
+
+Open [gallery.html](gallery.html) in a browser after downloading and extracting the repository. Keep the studio folder beside it. The editor runs offline and needs no account or installation. GitHub displays the HTML source.
+
+![Profile Studio with animated banner controls, an AI workflow and linked technology tiles](examples/studio.png)
+
+1. Select **Start blank** for your own details, or try the fictional example.
+2. Choose a banner and personalize the terminal. Add the AI animation only if it fits your work.
+3. Drag technologies between groups. Choose linked tiles or inline code, then set sections to open, closed or plain headings.
+4. Switch themes and check the full profile. **Download ZIP** saves the README and its assets. **Copy prompt** prepares an agent request for your review.
+
+[Studio guide](references/studio.md) · [Check a draft locally](references/delivery.md)
+
+For a visual update to an existing profile, give the agent your current README and ask it to preserve the wording. Studio starts a fresh draft.
+
 ## My GitHub profile
 
-I used this skill to create my GitHub README. Here’s the result.
+I used this skill to create my profile. This earlier example shows the animated Aarhus banner.
 
 ![My GitHub README with an animated terminal over the Aarhus skyline and C# and .NET highlighted in my daily stack](examples/profile-preview.gif)
 
@@ -41,7 +56,6 @@ Each style has a still and a moving version. Select a style to preview its motio
 | [05 Horizon](assets/horizon.gif) | Waves and a shooting star | [SVG](assets/horizon.svg) |
 | [06 Cyberpunk](examples/aarhus.gif) | Terminal, sunset and a city skyline | PNG still |
 
-**Interactive gallery** — download the skill folder and open [gallery.html](gallery.html) in a browser to compare styles, switch to stills and copy a prompt. GitHub displays the HTML source. The offline gallery is currently in Italian.
 
 ## Your city in Cyberpunk
 
