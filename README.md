@@ -2,7 +2,9 @@
 
 **[Try Profile Studio ↗](https://dario-miccinelli.github.io/github-readme-optimizer/)** · [Skill instructions](SKILL.md) · [MIT license](LICENSE)
 
-Turn a LinkedIn profile, a CV or a few notes into a personal GitHub README. Choose a style and see the full preview before publishing.
+**Profile Studio** is a free GitHub profile README generator. Choose an animated banner, group your tech stack into clickable cards and download your Markdown and images in one ZIP. The editor runs in your browser without a sign-in.
+
+**GitHub README Optimizer** is an open-source Agent Skill for Codex and other compatible agents. Turn a CV, LinkedIn profile or a few notes into a draft, or update your existing README while keeping your wording. Preview changes before publishing.
 
 ## Install with your agent
 
