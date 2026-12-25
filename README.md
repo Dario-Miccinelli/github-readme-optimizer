@@ -1,6 +1,6 @@
 # GitHub README Optimizer
 
-[Skill instructions](SKILL.md) · [MIT license](LICENSE)
+**[Try Profile Studio ↗](https://dario-miccinelli.github.io/github-readme-optimizer/)** · [Skill instructions](SKILL.md) · [MIT license](LICENSE)
 
 Turn a LinkedIn profile, a CV or a few notes into a personal GitHub README. Choose a style and see the full preview before publishing.
 
@@ -20,7 +20,9 @@ Leave my GitHub profile unchanged.
 
 ## Try Profile Studio
 
-Open [gallery.html](gallery.html) in a browser after downloading and extracting the repository. Keep the studio folder beside it. The editor runs offline and needs no account or installation. GitHub displays the HTML source.
+[Open Profile Studio in your browser](https://dario-miccinelli.github.io/github-readme-optimizer/) and try the editor without downloading anything or signing in. Your edits stay in the current tab.
+
+For offline use, download and extract this repository, then open [gallery.html](gallery.html) with the studio folder beside it.
 
 ![Profile Studio with animated banner controls, an AI workflow and linked technology tiles](examples/studio.png)
 
@@ -35,9 +37,9 @@ For a visual update to an existing profile, give the agent your current README a
 
 ## My GitHub profile
 
-I used this skill to create my profile. This earlier example shows the animated Aarhus banner.
+I used this skill to build my profile. On [the live page](https://github.com/Dario-Miccinelli), you can follow the technology cards to their documentation and expand or collapse After hours.
 
-![My GitHub README with an animated terminal over the Aarhus skyline and C# and .NET highlighted in my daily stack](examples/profile-preview.gif)
+![Dario’s profile with the Aarhus skyline, animated AI workflow, linked technology cards and expanded After hours section](examples/profile-preview.gif)
 
 [View my profile on GitHub](https://github.com/Dario-Miccinelli) · [Open the full-size GIF](examples/profile-preview.gif)
 
